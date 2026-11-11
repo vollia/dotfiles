@@ -15,7 +15,7 @@ input {
             // For example:
             // layout "us,ru"
             // options "grp:win_space_toggle,compose:ralt,ctrl:nocaps"
-            options "compose:caps"
+            options "compose:caps,ctrl:swap_lalt_lctl,grp:alt_shift_toggle"
 
             // If this section is empty, niri will fetch xkb settings
             // from org.freedesktop.locale1. You can control these using
@@ -720,3 +720,4 @@ include "dms/binds.kdl"
 
 include "dms/windowrules.kdl"
 include "dms/layout.kdl"
+include "dms/input.kdl"
