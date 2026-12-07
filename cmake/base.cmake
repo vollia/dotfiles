@@ -16,7 +16,7 @@ message(STATUS "- CMAKE_EXPORT_COMPILE_COMMANDS ${CMAKE_EXPORT_COMPILE_COMMANDS}
 # set(CMAKE_Fortran_SOURCE_FILE_EXTENSIONS "f90" CACHE STRING "" FORCE)
 # message(STATUS "- CMAKE_Fortran_SOURCE_FILE_EXTENSIONS ${CMAKE_Fortran_SOURCE_FILE_EXTENSIONS}")
 
-set(CMAKE_CXX_FLAGS "-Wall -Wextra -Wshadow -Woverloaded-virtual -Wno-deprecated -Wno-strict-overflow -Wno-array-bounds -Wunreachable-code -fdiagnostics-color=always" CACHE STRING "" FORCE)
+# set(CMAKE_CXX_FLAGS "-Wall -Wextra -Wshadow -Woverloaded-virtual -Wno-deprecated -Wno-strict-overflow -Wno-array-bounds -Wunreachable-code -fdiagnostics-color=always" CACHE STRING "" FORCE)
 message(STATUS "- CMAKE_CXX_FLAGS ${CMAKE_CXX_FLAGS}")
 
 message(STATUS "--- end cache")
